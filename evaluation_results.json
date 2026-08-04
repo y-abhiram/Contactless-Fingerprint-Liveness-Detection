@@ -1,0 +1,859 @@
+{
+  "threshold": 0.99,
+  "validation_selected": {
+    "threshold": 0.99,
+    "apcer": 0.0,
+    "bpcer": 0.0,
+    "distance_to_target_bpcer": 0.03,
+    "distance_to_eer": 0.0
+  },
+  "validation_eer": {
+    "threshold": 0.5,
+    "apcer": 0.0,
+    "bpcer": 0.0,
+    "distance_to_target_bpcer": 0.03,
+    "distance_to_eer": 0.0
+  },
+  "test": {
+    "n_images": 20,
+    "n_live": 10,
+    "n_spoof": 10,
+    "accuracy": 1.0,
+    "apcer": 0.0,
+    "bpcer": 0.0,
+    "eer": 0.0,
+    "eer_threshold": 0.58,
+    "inference_time_ms_cpu_or_device": 8.600105266668834
+  },
+  "test_scores": [
+    {
+      "path": "processed_data/test/live/IMG20260804170612_01.jpg",
+      "label": "live",
+      "live_score": 1.0,
+      "prediction": "live"
+    },
+    {
+      "path": "processed_data/test/live/IMG20260804170637_01.jpg",
+      "label": "live",
+      "live_score": 1.0,
+      "prediction": "live"
+    },
+    {
+      "path": "processed_data/test/live/IMG20260804170649_01.jpg",
+      "label": "live",
+      "live_score": 1.0,
+      "prediction": "live"
+    },
+    {
+      "path": "processed_data/test/live/IMG20260804172858_01.jpg",
+      "label": "live",
+      "live_score": 1.0,
+      "prediction": "live"
+    },
+    {
+      "path": "processed_data/test/live/IMG20260804172901_01.jpg",
+      "label": "live",
+      "live_score": 1.0,
+      "prediction": "live"
+    },
+    {
+      "path": "processed_data/test/live/IMG20260804173029_01.jpg",
+      "label": "live",
+      "live_score": 1.0,
+      "prediction": "live"
+    },
+    {
+      "path": "processed_data/test/live/IMG20260804173124.jpg",
+      "label": "live",
+      "live_score": 1.0,
+      "prediction": "live"
+    },
+    {
+      "path": "processed_data/test/live/IMG20260804173139_01.jpg",
+      "label": "live",
+      "live_score": 1.0,
+      "prediction": "live"
+    },
+    {
+      "path": "processed_data/test/live/IMG20260804173618.jpg",
+      "label": "live",
+      "live_score": 1.0,
+      "prediction": "live"
+    },
+    {
+      "path": "processed_data/test/live/IMG_20260804_173659.jpg",
+      "label": "live",
+      "live_score": 1.0,
+      "prediction": "live"
+    },
+    {
+      "path": "processed_data/test/spoof/IMG20260804181938_01.jpg",
+      "label": "spoof",
+      "live_score": 0.0051173013634979725,
+      "prediction": "spoof"
+    },
+    {
+      "path": "processed_data/test/spoof/IMG20260804181948_01.jpg",
+      "label": "spoof",
+      "live_score": 0.012457928620278835,
+      "prediction": "spoof"
+    },
+    {
+      "path": "processed_data/test/spoof/IMG20260804182017_01.jpg",
+      "label": "spoof",
+      "live_score": 0.0615682527422905,
+      "prediction": "spoof"
+    },
+    {
+      "path": "processed_data/test/spoof/IMG20260804182019_01.jpg",
+      "label": "spoof",
+      "live_score": 0.005315713584423065,
+      "prediction": "spoof"
+    },
+    {
+      "path": "processed_data/test/spoof/IMG20260804182036_01.jpg",
+      "label": "spoof",
+      "live_score": 0.002052438212558627,
+      "prediction": "spoof"
+    },
+    {
+      "path": "processed_data/test/spoof/IMG20260804182057_01.jpg",
+      "label": "spoof",
+      "live_score": 0.02804284170269966,
+      "prediction": "spoof"
+    },
+    {
+      "path": "processed_data/test/spoof/IMG20260804182117_01.jpg",
+      "label": "spoof",
+      "live_score": 0.5760367512702942,
+      "prediction": "spoof"
+    },
+    {
+      "path": "processed_data/test/spoof/IMG20260804182140_01.jpg",
+      "label": "spoof",
+      "live_score": 0.0010373296681791544,
+      "prediction": "spoof"
+    },
+    {
+      "path": "processed_data/test/spoof/IMG20260804182156_01.jpg",
+      "label": "spoof",
+      "live_score": 0.16752968728542328,
+      "prediction": "spoof"
+    },
+    {
+      "path": "processed_data/test/spoof/IMG20260804182216_01.jpg",
+      "label": "spoof",
+      "live_score": 0.2874000072479248,
+      "prediction": "spoof"
+    }
+  ],
+  "test_curve": [
+    {
+      "threshold": 0.0,
+      "apcer": 1.0,
+      "bpcer": 0.0,
+      "distance_to_target_bpcer": 0.03,
+      "distance_to_eer": 1.0
+    },
+    {
+      "threshold": 0.01,
+      "apcer": 0.6,
+      "bpcer": 0.0,
+      "distance_to_target_bpcer": 0.03,
+      "distance_to_eer": 0.6
+    },
+    {
+      "threshold": 0.02,
+      "apcer": 0.5,
+      "bpcer": 0.0,
+      "distance_to_target_bpcer": 0.03,
+      "distance_to_eer": 0.5
+    },
+    {
+      "threshold": 0.03,
+      "apcer": 0.4,
+      "bpcer": 0.0,
+      "distance_to_target_bpcer": 0.03,
+      "distance_to_eer": 0.4
+    },
+    {
+      "threshold": 0.04,
+      "apcer": 0.4,
+      "bpcer": 0.0,
+      "distance_to_target_bpcer": 0.03,
+      "distance_to_eer": 0.4
+    },
+    {
+      "threshold": 0.05,
+      "apcer": 0.4,
+      "bpcer": 0.0,
+      "distance_to_target_bpcer": 0.03,
+      "distance_to_eer": 0.4
+    },
+    {
+      "threshold": 0.06,
+      "apcer": 0.4,
+      "bpcer": 0.0,
+      "distance_to_target_bpcer": 0.03,
+      "distance_to_eer": 0.4
+    },
+    {
+      "threshold": 0.07,
+      "apcer": 0.3,
+      "bpcer": 0.0,
+      "distance_to_target_bpcer": 0.03,
+      "distance_to_eer": 0.3
+    },
+    {
+      "threshold": 0.08,
+      "apcer": 0.3,
+      "bpcer": 0.0,
+      "distance_to_target_bpcer": 0.03,
+      "distance_to_eer": 0.3
+    },
+    {
+      "threshold": 0.09,
+      "apcer": 0.3,
+      "bpcer": 0.0,
+      "distance_to_target_bpcer": 0.03,
+      "distance_to_eer": 0.3
+    },
+    {
+      "threshold": 0.1,
+      "apcer": 0.3,
+      "bpcer": 0.0,
+      "distance_to_target_bpcer": 0.03,
+      "distance_to_eer": 0.3
+    },
+    {
+      "threshold": 0.11,
+      "apcer": 0.3,
+      "bpcer": 0.0,
+      "distance_to_target_bpcer": 0.03,
+      "distance_to_eer": 0.3
+    },
+    {
+      "threshold": 0.12,
+      "apcer": 0.3,
+      "bpcer": 0.0,
+      "distance_to_target_bpcer": 0.03,
+      "distance_to_eer": 0.3
+    },
+    {
+      "threshold": 0.13,
+      "apcer": 0.3,
+      "bpcer": 0.0,
+      "distance_to_target_bpcer": 0.03,
+      "distance_to_eer": 0.3
+    },
+    {
+      "threshold": 0.14,
+      "apcer": 0.3,
+      "bpcer": 0.0,
+      "distance_to_target_bpcer": 0.03,
+      "distance_to_eer": 0.3
+    },
+    {
+      "threshold": 0.15,
+      "apcer": 0.3,
+      "bpcer": 0.0,
+      "distance_to_target_bpcer": 0.03,
+      "distance_to_eer": 0.3
+    },
+    {
+      "threshold": 0.16,
+      "apcer": 0.3,
+      "bpcer": 0.0,
+      "distance_to_target_bpcer": 0.03,
+      "distance_to_eer": 0.3
+    },
+    {
+      "threshold": 0.17,
+      "apcer": 0.2,
+      "bpcer": 0.0,
+      "distance_to_target_bpcer": 0.03,
+      "distance_to_eer": 0.2
+    },
+    {
+      "threshold": 0.18,
+      "apcer": 0.2,
+      "bpcer": 0.0,
+      "distance_to_target_bpcer": 0.03,
+      "distance_to_eer": 0.2
+    },
+    {
+      "threshold": 0.19,
+      "apcer": 0.2,
+      "bpcer": 0.0,
+      "distance_to_target_bpcer": 0.03,
+      "distance_to_eer": 0.2
+    },
+    {
+      "threshold": 0.2,
+      "apcer": 0.2,
+      "bpcer": 0.0,
+      "distance_to_target_bpcer": 0.03,
+      "distance_to_eer": 0.2
+    },
+    {
+      "threshold": 0.21,
+      "apcer": 0.2,
+      "bpcer": 0.0,
+      "distance_to_target_bpcer": 0.03,
+      "distance_to_eer": 0.2
+    },
+    {
+      "threshold": 0.22,
+      "apcer": 0.2,
+      "bpcer": 0.0,
+      "distance_to_target_bpcer": 0.03,
+      "distance_to_eer": 0.2
+    },
+    {
+      "threshold": 0.23,
+      "apcer": 0.2,
+      "bpcer": 0.0,
+      "distance_to_target_bpcer": 0.03,
+      "distance_to_eer": 0.2
+    },
+    {
+      "threshold": 0.24,
+      "apcer": 0.2,
+      "bpcer": 0.0,
+      "distance_to_target_bpcer": 0.03,
+      "distance_to_eer": 0.2
+    },
+    {
+      "threshold": 0.25,
+      "apcer": 0.2,
+      "bpcer": 0.0,
+      "distance_to_target_bpcer": 0.03,
+      "distance_to_eer": 0.2
+    },
+    {
+      "threshold": 0.26,
+      "apcer": 0.2,
+      "bpcer": 0.0,
+      "distance_to_target_bpcer": 0.03,
+      "distance_to_eer": 0.2
+    },
+    {
+      "threshold": 0.27,
+      "apcer": 0.2,
+      "bpcer": 0.0,
+      "distance_to_target_bpcer": 0.03,
+      "distance_to_eer": 0.2
+    },
+    {
+      "threshold": 0.28,
+      "apcer": 0.2,
+      "bpcer": 0.0,
+      "distance_to_target_bpcer": 0.03,
+      "distance_to_eer": 0.2
+    },
+    {
+      "threshold": 0.29,
+      "apcer": 0.1,
+      "bpcer": 0.0,
+      "distance_to_target_bpcer": 0.03,
+      "distance_to_eer": 0.1
+    },
+    {
+      "threshold": 0.3,
+      "apcer": 0.1,
+      "bpcer": 0.0,
+      "distance_to_target_bpcer": 0.03,
+      "distance_to_eer": 0.1
+    },
+    {
+      "threshold": 0.31,
+      "apcer": 0.1,
+      "bpcer": 0.0,
+      "distance_to_target_bpcer": 0.03,
+      "distance_to_eer": 0.1
+    },
+    {
+      "threshold": 0.32,
+      "apcer": 0.1,
+      "bpcer": 0.0,
+      "distance_to_target_bpcer": 0.03,
+      "distance_to_eer": 0.1
+    },
+    {
+      "threshold": 0.33,
+      "apcer": 0.1,
+      "bpcer": 0.0,
+      "distance_to_target_bpcer": 0.03,
+      "distance_to_eer": 0.1
+    },
+    {
+      "threshold": 0.34,
+      "apcer": 0.1,
+      "bpcer": 0.0,
+      "distance_to_target_bpcer": 0.03,
+      "distance_to_eer": 0.1
+    },
+    {
+      "threshold": 0.35,
+      "apcer": 0.1,
+      "bpcer": 0.0,
+      "distance_to_target_bpcer": 0.03,
+      "distance_to_eer": 0.1
+    },
+    {
+      "threshold": 0.36,
+      "apcer": 0.1,
+      "bpcer": 0.0,
+      "distance_to_target_bpcer": 0.03,
+      "distance_to_eer": 0.1
+    },
+    {
+      "threshold": 0.37,
+      "apcer": 0.1,
+      "bpcer": 0.0,
+      "distance_to_target_bpcer": 0.03,
+      "distance_to_eer": 0.1
+    },
+    {
+      "threshold": 0.38,
+      "apcer": 0.1,
+      "bpcer": 0.0,
+      "distance_to_target_bpcer": 0.03,
+      "distance_to_eer": 0.1
+    },
+    {
+      "threshold": 0.39,
+      "apcer": 0.1,
+      "bpcer": 0.0,
+      "distance_to_target_bpcer": 0.03,
+      "distance_to_eer": 0.1
+    },
+    {
+      "threshold": 0.4,
+      "apcer": 0.1,
+      "bpcer": 0.0,
+      "distance_to_target_bpcer": 0.03,
+      "distance_to_eer": 0.1
+    },
+    {
+      "threshold": 0.41,
+      "apcer": 0.1,
+      "bpcer": 0.0,
+      "distance_to_target_bpcer": 0.03,
+      "distance_to_eer": 0.1
+    },
+    {
+      "threshold": 0.42,
+      "apcer": 0.1,
+      "bpcer": 0.0,
+      "distance_to_target_bpcer": 0.03,
+      "distance_to_eer": 0.1
+    },
+    {
+      "threshold": 0.43,
+      "apcer": 0.1,
+      "bpcer": 0.0,
+      "distance_to_target_bpcer": 0.03,
+      "distance_to_eer": 0.1
+    },
+    {
+      "threshold": 0.44,
+      "apcer": 0.1,
+      "bpcer": 0.0,
+      "distance_to_target_bpcer": 0.03,
+      "distance_to_eer": 0.1
+    },
+    {
+      "threshold": 0.45,
+      "apcer": 0.1,
+      "bpcer": 0.0,
+      "distance_to_target_bpcer": 0.03,
+      "distance_to_eer": 0.1
+    },
+    {
+      "threshold": 0.46,
+      "apcer": 0.1,
+      "bpcer": 0.0,
+      "distance_to_target_bpcer": 0.03,
+      "distance_to_eer": 0.1
+    },
+    {
+      "threshold": 0.47,
+      "apcer": 0.1,
+      "bpcer": 0.0,
+      "distance_to_target_bpcer": 0.03,
+      "distance_to_eer": 0.1
+    },
+    {
+      "threshold": 0.48,
+      "apcer": 0.1,
+      "bpcer": 0.0,
+      "distance_to_target_bpcer": 0.03,
+      "distance_to_eer": 0.1
+    },
+    {
+      "threshold": 0.49,
+      "apcer": 0.1,
+      "bpcer": 0.0,
+      "distance_to_target_bpcer": 0.03,
+      "distance_to_eer": 0.1
+    },
+    {
+      "threshold": 0.5,
+      "apcer": 0.1,
+      "bpcer": 0.0,
+      "distance_to_target_bpcer": 0.03,
+      "distance_to_eer": 0.1
+    },
+    {
+      "threshold": 0.51,
+      "apcer": 0.1,
+      "bpcer": 0.0,
+      "distance_to_target_bpcer": 0.03,
+      "distance_to_eer": 0.1
+    },
+    {
+      "threshold": 0.52,
+      "apcer": 0.1,
+      "bpcer": 0.0,
+      "distance_to_target_bpcer": 0.03,
+      "distance_to_eer": 0.1
+    },
+    {
+      "threshold": 0.53,
+      "apcer": 0.1,
+      "bpcer": 0.0,
+      "distance_to_target_bpcer": 0.03,
+      "distance_to_eer": 0.1
+    },
+    {
+      "threshold": 0.54,
+      "apcer": 0.1,
+      "bpcer": 0.0,
+      "distance_to_target_bpcer": 0.03,
+      "distance_to_eer": 0.1
+    },
+    {
+      "threshold": 0.55,
+      "apcer": 0.1,
+      "bpcer": 0.0,
+      "distance_to_target_bpcer": 0.03,
+      "distance_to_eer": 0.1
+    },
+    {
+      "threshold": 0.56,
+      "apcer": 0.1,
+      "bpcer": 0.0,
+      "distance_to_target_bpcer": 0.03,
+      "distance_to_eer": 0.1
+    },
+    {
+      "threshold": 0.57,
+      "apcer": 0.1,
+      "bpcer": 0.0,
+      "distance_to_target_bpcer": 0.03,
+      "distance_to_eer": 0.1
+    },
+    {
+      "threshold": 0.58,
+      "apcer": 0.0,
+      "bpcer": 0.0,
+      "distance_to_target_bpcer": 0.03,
+      "distance_to_eer": 0.0
+    },
+    {
+      "threshold": 0.59,
+      "apcer": 0.0,
+      "bpcer": 0.0,
+      "distance_to_target_bpcer": 0.03,
+      "distance_to_eer": 0.0
+    },
+    {
+      "threshold": 0.6,
+      "apcer": 0.0,
+      "bpcer": 0.0,
+      "distance_to_target_bpcer": 0.03,
+      "distance_to_eer": 0.0
+    },
+    {
+      "threshold": 0.61,
+      "apcer": 0.0,
+      "bpcer": 0.0,
+      "distance_to_target_bpcer": 0.03,
+      "distance_to_eer": 0.0
+    },
+    {
+      "threshold": 0.62,
+      "apcer": 0.0,
+      "bpcer": 0.0,
+      "distance_to_target_bpcer": 0.03,
+      "distance_to_eer": 0.0
+    },
+    {
+      "threshold": 0.63,
+      "apcer": 0.0,
+      "bpcer": 0.0,
+      "distance_to_target_bpcer": 0.03,
+      "distance_to_eer": 0.0
+    },
+    {
+      "threshold": 0.64,
+      "apcer": 0.0,
+      "bpcer": 0.0,
+      "distance_to_target_bpcer": 0.03,
+      "distance_to_eer": 0.0
+    },
+    {
+      "threshold": 0.65,
+      "apcer": 0.0,
+      "bpcer": 0.0,
+      "distance_to_target_bpcer": 0.03,
+      "distance_to_eer": 0.0
+    },
+    {
+      "threshold": 0.66,
+      "apcer": 0.0,
+      "bpcer": 0.0,
+      "distance_to_target_bpcer": 0.03,
+      "distance_to_eer": 0.0
+    },
+    {
+      "threshold": 0.67,
+      "apcer": 0.0,
+      "bpcer": 0.0,
+      "distance_to_target_bpcer": 0.03,
+      "distance_to_eer": 0.0
+    },
+    {
+      "threshold": 0.68,
+      "apcer": 0.0,
+      "bpcer": 0.0,
+      "distance_to_target_bpcer": 0.03,
+      "distance_to_eer": 0.0
+    },
+    {
+      "threshold": 0.69,
+      "apcer": 0.0,
+      "bpcer": 0.0,
+      "distance_to_target_bpcer": 0.03,
+      "distance_to_eer": 0.0
+    },
+    {
+      "threshold": 0.7,
+      "apcer": 0.0,
+      "bpcer": 0.0,
+      "distance_to_target_bpcer": 0.03,
+      "distance_to_eer": 0.0
+    },
+    {
+      "threshold": 0.71,
+      "apcer": 0.0,
+      "bpcer": 0.0,
+      "distance_to_target_bpcer": 0.03,
+      "distance_to_eer": 0.0
+    },
+    {
+      "threshold": 0.72,
+      "apcer": 0.0,
+      "bpcer": 0.0,
+      "distance_to_target_bpcer": 0.03,
+      "distance_to_eer": 0.0
+    },
+    {
+      "threshold": 0.73,
+      "apcer": 0.0,
+      "bpcer": 0.0,
+      "distance_to_target_bpcer": 0.03,
+      "distance_to_eer": 0.0
+    },
+    {
+      "threshold": 0.74,
+      "apcer": 0.0,
+      "bpcer": 0.0,
+      "distance_to_target_bpcer": 0.03,
+      "distance_to_eer": 0.0
+    },
+    {
+      "threshold": 0.75,
+      "apcer": 0.0,
+      "bpcer": 0.0,
+      "distance_to_target_bpcer": 0.03,
+      "distance_to_eer": 0.0
+    },
+    {
+      "threshold": 0.76,
+      "apcer": 0.0,
+      "bpcer": 0.0,
+      "distance_to_target_bpcer": 0.03,
+      "distance_to_eer": 0.0
+    },
+    {
+      "threshold": 0.77,
+      "apcer": 0.0,
+      "bpcer": 0.0,
+      "distance_to_target_bpcer": 0.03,
+      "distance_to_eer": 0.0
+    },
+    {
+      "threshold": 0.78,
+      "apcer": 0.0,
+      "bpcer": 0.0,
+      "distance_to_target_bpcer": 0.03,
+      "distance_to_eer": 0.0
+    },
+    {
+      "threshold": 0.79,
+      "apcer": 0.0,
+      "bpcer": 0.0,
+      "distance_to_target_bpcer": 0.03,
+      "distance_to_eer": 0.0
+    },
+    {
+      "threshold": 0.8,
+      "apcer": 0.0,
+      "bpcer": 0.0,
+      "distance_to_target_bpcer": 0.03,
+      "distance_to_eer": 0.0
+    },
+    {
+      "threshold": 0.81,
+      "apcer": 0.0,
+      "bpcer": 0.0,
+      "distance_to_target_bpcer": 0.03,
+      "distance_to_eer": 0.0
+    },
+    {
+      "threshold": 0.82,
+      "apcer": 0.0,
+      "bpcer": 0.0,
+      "distance_to_target_bpcer": 0.03,
+      "distance_to_eer": 0.0
+    },
+    {
+      "threshold": 0.83,
+      "apcer": 0.0,
+      "bpcer": 0.0,
+      "distance_to_target_bpcer": 0.03,
+      "distance_to_eer": 0.0
+    },
+    {
+      "threshold": 0.84,
+      "apcer": 0.0,
+      "bpcer": 0.0,
+      "distance_to_target_bpcer": 0.03,
+      "distance_to_eer": 0.0
+    },
+    {
+      "threshold": 0.85,
+      "apcer": 0.0,
+      "bpcer": 0.0,
+      "distance_to_target_bpcer": 0.03,
+      "distance_to_eer": 0.0
+    },
+    {
+      "threshold": 0.86,
+      "apcer": 0.0,
+      "bpcer": 0.0,
+      "distance_to_target_bpcer": 0.03,
+      "distance_to_eer": 0.0
+    },
+    {
+      "threshold": 0.87,
+      "apcer": 0.0,
+      "bpcer": 0.0,
+      "distance_to_target_bpcer": 0.03,
+      "distance_to_eer": 0.0
+    },
+    {
+      "threshold": 0.88,
+      "apcer": 0.0,
+      "bpcer": 0.0,
+      "distance_to_target_bpcer": 0.03,
+      "distance_to_eer": 0.0
+    },
+    {
+      "threshold": 0.89,
+      "apcer": 0.0,
+      "bpcer": 0.0,
+      "distance_to_target_bpcer": 0.03,
+      "distance_to_eer": 0.0
+    },
+    {
+      "threshold": 0.9,
+      "apcer": 0.0,
+      "bpcer": 0.0,
+      "distance_to_target_bpcer": 0.03,
+      "distance_to_eer": 0.0
+    },
+    {
+      "threshold": 0.91,
+      "apcer": 0.0,
+      "bpcer": 0.0,
+      "distance_to_target_bpcer": 0.03,
+      "distance_to_eer": 0.0
+    },
+    {
+      "threshold": 0.92,
+      "apcer": 0.0,
+      "bpcer": 0.0,
+      "distance_to_target_bpcer": 0.03,
+      "distance_to_eer": 0.0
+    },
+    {
+      "threshold": 0.93,
+      "apcer": 0.0,
+      "bpcer": 0.0,
+      "distance_to_target_bpcer": 0.03,
+      "distance_to_eer": 0.0
+    },
+    {
+      "threshold": 0.94,
+      "apcer": 0.0,
+      "bpcer": 0.0,
+      "distance_to_target_bpcer": 0.03,
+      "distance_to_eer": 0.0
+    },
+    {
+      "threshold": 0.95,
+      "apcer": 0.0,
+      "bpcer": 0.0,
+      "distance_to_target_bpcer": 0.03,
+      "distance_to_eer": 0.0
+    },
+    {
+      "threshold": 0.96,
+      "apcer": 0.0,
+      "bpcer": 0.0,
+      "distance_to_target_bpcer": 0.03,
+      "distance_to_eer": 0.0
+    },
+    {
+      "threshold": 0.97,
+      "apcer": 0.0,
+      "bpcer": 0.0,
+      "distance_to_target_bpcer": 0.03,
+      "distance_to_eer": 0.0
+    },
+    {
+      "threshold": 0.98,
+      "apcer": 0.0,
+      "bpcer": 0.0,
+      "distance_to_target_bpcer": 0.03,
+      "distance_to_eer": 0.0
+    },
+    {
+      "threshold": 0.99,
+      "apcer": 0.0,
+      "bpcer": 0.0,
+      "distance_to_target_bpcer": 0.03,
+      "distance_to_eer": 0.0
+    },
+    {
+      "threshold": 1.0,
+      "apcer": 0.0,
+      "bpcer": 0.0,
+      "distance_to_target_bpcer": 0.03,
+      "distance_to_eer": 0.0
+    }
+  ]
+}
