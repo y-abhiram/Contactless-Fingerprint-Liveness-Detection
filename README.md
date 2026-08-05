@@ -1,6 +1,6 @@
 # Fingerprint Liveness Detection PAD Module
 
-## Assignment 3 - YellowSense Technologies
+
 
 This project implements a **Fingerprint Liveness Detection** / **Presentation Attack Detection (PAD)** module for contactless fingerprint authentication.
 
